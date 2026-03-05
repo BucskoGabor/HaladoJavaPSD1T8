@@ -25,7 +25,7 @@ public class ProductService {
         return productRepository.save(product);
     }
 
-    public Product update(Product product) {
+    public Product update(Long id, Product product) {
         return productRepository.save(product);
     }
 
